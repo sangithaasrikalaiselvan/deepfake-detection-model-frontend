@@ -30,7 +30,7 @@ function LandingPage({ onLaunch }: LandingPageProps) {
 
         <button
           onClick={onLaunch}
-          className="group relative px-8 sm:px-12 lg:px-16 py-4 sm:py-5 lg:py-6 bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white text-base sm:text-lg lg:text-xl font-semibold rounded-full transition-all duration-300 transform hover:scale-105 hover:shadow-[0_0_40px_rgba(6,182,212,0.6)] animate-float-slow"
+          className="group relative px-8 sm:px-12 lg:px-16 py-4 sm:py-5 lg:py-6 bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white text-base sm:text-lg lg:text-xl font-semibold rounded-full transition-all duration-300 transform sm:hover:scale-105 sm:hover:shadow-[0_0_40px_rgba(6,182,212,0.6)] animate-float-slow"
         >
           <span className="flex items-center gap-3">
             <Scan className="w-5 h-5 sm:w-6 sm:h-6" />
